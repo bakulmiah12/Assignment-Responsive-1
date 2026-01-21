@@ -30,6 +30,18 @@
   font-weight: bold;
   font-family: "Inter", sans-serif;
 }
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: white;
+}
 .btn {
   color: white;
   border-radius: 30px;
@@ -197,5 +209,118 @@ p {
    padding: 50px;
    border-radius: 15px;
 }
-.card-sp {
+.w-1{
+  color: rgba(251, 9, 180, 1);
+}
+.footer-container{
+  background-image: url("./assets/footer-bg.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+.footer-container>h1{
+  color: white;
+}
+.footer-list span{
+  margin-right: -20px;
+}
+.footer-list{
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  color: gray;
+  font-size: 20px;
+
+}
+.copy-right{
+  font-size: 20px;
+  color: gray;
+}
+@media screen and (max-width: 576px) {
+  .nav-link {
+    display: none;
+    flex-direction: column;
+    background: rgba(26, 11, 46, 1);
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .navbar {
+    padding: 20px;
+  }
+  .nav-link.active {
+    display: flex;
+  }
+
+  .info {
+    margin-top: 50px;
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .btnpar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .container1 {
+    flex-direction: column;
+    gap: 40px;
+    padding-top: 50px;
+  }
+
+  .par1 {
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+  }
+
+  .des {
+    width: 90%;
+    padding: 30px;
+  }
+
+  .round {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-list {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+@media screen and (max-width: 992px) {
+  .navbar {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .container1 {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+
+  .par1 {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .round {
+    gap: 20px;
+    padding: 30px;
+  }
+
+  .des {
+    width: 70%;
+  }
 }
