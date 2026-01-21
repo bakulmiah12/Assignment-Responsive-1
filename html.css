@@ -1,0 +1,201 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+/* font-family: "Inter", sans-serif; */
+* {
+  margin: 0px;
+  padding: 0px;
+}
+.banner-container {
+  background-image: url("./assets/hero-bg.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 70px;
+  padding-right: 70px;
+}
+.nav-link {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.nav-link li > a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: "Inter", sans-serif;
+}
+.btn {
+  color: white;
+  border-radius: 30px;
+  padding: 10px;
+  background: var(
+    --Linear,
+    linear-gradient(
+      47.64deg,
+      rgba(247, 233, 63, 1),
+      rgba(251, 9, 180, 1),
+      rgba(145, 0, 248, 1)
+    )
+  );
+  font-family: "Inter", sans-serif;
+}
+.brand {
+  font-family: "Inter", sans-serif;
+  color: white;
+}
+#brand-special {
+  color: rgba(251, 9, 180, 1);
+}
+.info {
+  font-family: Inter;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 100px;
+}
+.btnpar {
+  display: flex;
+  gap: 30px;
+}
+.circle {
+  border: 3px solid white;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  padding: 50px;
+  outline: 3px solid whitesmoke;
+  outline-offset: 3px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(
+    --Linear,
+    linear-gradient(
+      47.64deg,
+      rgba(247, 233, 63, 1),
+      rgba(251, 9, 180, 1),
+      rgba(145, 0, 248, 1)
+    )
+  );
+}
+.circle img {
+  width: 100%;
+}
+.colorPrimary {
+  color: var(--#00FF88, rgba(0, 255, 136, 1));
+  font-family: Inter;
+}
+.another {
+  padding: 10px;
+  border-radius: 30px;
+  border: 1px solid rgba(0, 255, 136, 1);
+  color: rgba(0, 255, 136, 1);
+}
+.des {
+  padding: 60px;
+  font-family: Inter;
+  text-align: center;
+  width: 50%;
+  margin: auto;
+}
+.head {
+  color: white;
+  margin-bottom: 30px;
+}
+.text1,
+.text2 {
+  color: gray;
+}
+.box {
+  display: flex;
+  color: white;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.primaryColor {
+  color: #00ff88;
+  font-family: Inter;
+  font-weight: bold;
+}
+.container1 {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 100px;
+}
+.main {
+  background-color: rgba(26, 11, 46, 1);
+}
+.container2 {
+  padding: 50px;
+}
+.head2 {
+  text-align: center;
+  color: white;
+  margin-top: 50px;
+}
+.par1 {
+  margin-top: 30px;
+}
+.card {
+  color: white;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  background-color: rgba(37, 13, 68, 1);
+}
+.card > img {
+  width: 100%;
+}
+.par1 {
+  display: flex;
+  justify-content: space-around;
+}
+.card h2,
+p {
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-bottom: 10px;
+}
+.card h2 {
+  margin-top: 20px;
+}
+.alex {
+  color: white;
+}
+.information {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.alexInfo {
+  color: lightgray;
+  padding-left: 0px;
+}
+.round {
+  background-color: rgba(83, 60, 114, 1);
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 50px;
+}
+.box-two {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+   font-family: "Inter", sans-serif;
+   padding: 50px;
+   border-radius: 15px;
+}
+.card-sp {
+}
